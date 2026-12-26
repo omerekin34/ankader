@@ -70,7 +70,7 @@ export default function WhatsAppFloat({ phone = "+90 531 945 02 36" }: { phone?:
     return () => document.removeEventListener("pointerdown", onPointer);
   }, [open]);
 
-  if (pathname.startsWith("/admin")) return null;
+  if (pathname.startsWith("/admin") || pathname.startsWith("/ebys")) return null;
 
   return (
     <div ref={box} className="fixed right-5 bottom-5 z-40 sm:right-7 sm:bottom-7">
