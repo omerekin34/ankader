@@ -39,8 +39,6 @@ export default function EbysLogin({ ilk = false }: { ilk?: boolean }) {
       <div className="kart giris w-full max-w-md !p-8 text-center">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img src="/logo.png" alt="ANKADER" className="amblem mx-auto" />
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/logo.png" alt="ANKADER" className="mx-auto h-14 object-contain" />
         <h3 className="mt-2 !mb-1 text-xl font-bold text-[#f8fafc]">
           PENDİK İTO ŞEHİT AHMET ASLANHAN İMAM HATİP LİSESİ MEZUNLARI VE MENSUPLARI
           DERNEĞİ
